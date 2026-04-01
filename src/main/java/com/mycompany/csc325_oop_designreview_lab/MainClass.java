@@ -3,6 +3,7 @@
  */
 
 package com.mycompany.csc325_oop_designreview_lab;
+import java.util.Scanner;
 
 /**
  *
@@ -10,35 +11,45 @@ package com.mycompany.csc325_oop_designreview_lab;
  */
 public class MainClass {
 
- public static void main(String[] args) {
-		// ToDo 5: Fix the error
+		public static void main(String[] args) {
 
-		// ToDo 6: Fix the constructor of the Student class
+			// Create Scanner object to read user input
+			Scanner input = new Scanner(System.in);
 
-                // Todo 7: Create two classes for Freshman and Senior 
+			// Create Student object
+			Student std1 = new Student("James", 20);
 
-                // ToDo 8: The senior class should have a minimum of 85 credits  
+			// Create Freshman object
+			Freshman std2 = new Freshman("James", 20, 12);
 
-		// ToDo 9: Add a toString method for the Student class
-		// ToDo 10: Add a toString method for the Freshman class
+			// Create Senior object
+			Senior std3 = new Senior("John", 30, 90);
 
-		Student std1= new Student("James", 20);
-                // ToDo 11: Add a toString method for the Senior class
+			// Set addresses
+			std1.setAddress("New York");
+			std2.setAddress("New Jersey");
+			std3.setAddress("Los Angeles");
 
-		Freshman std1= new Student("James", 20, 12); // name, age, credits
+			// Ask user to enter GPA values
+			System.out.print("Enter GPA for student: ");
+			std1.setGpa(input.nextDouble());
 
-                Senior std2 = new Student("John", 30, 90);
+			System.out.print("Enter GPA for freshman: ");
+			std2.setGpa(input.nextDouble());
 
-		// ToDo 12: Set the gpa of the student using the scanner and user
-		// 			input and then print the output.
+			System.out.print("Enter GPA for senior: ");
+			std3.setGpa(input.nextDouble());
 
-		System.out.println(std1);
+			// Print objects using toString methods
+			System.out.println();
+			System.out.println(std1);
 
-                System.out.println(std2);
+			System.out.println();
+			System.out.println(std2);
 
-		// ToDo 13: add comments and explain your code
+			System.out.println();
+			System.out.println(std3);
 
+		}
 	}
-
-}
 
